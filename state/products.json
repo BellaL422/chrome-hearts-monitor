@@ -83,7 +83,7 @@
   "consecutive_failures": "0",
   "emptied_sections": "[]",
   "failure_alerted": "0",
-  "last_heartbeat": "1796207656.0765193",
+  "last_heartbeat": "1796302306.591325",
   "last_new_product_at": "1794993012.0389888",
   "seeded": "1"
  },
@@ -252,8 +252,8 @@
    "category": "/scents",
    "first_seen": 1787608474.4826767,
    "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dwdb72e61d/img_products/hi-res/162045CRYXXX274_1.png?sw=800&sh=1000",
-   "in_stock": 1,
-   "last_seen": 1790338537.9347715,
+   "in_stock": 0,
+   "last_seen": 1796302306.5903792,
    "name": "+33+ Scented Candle 220g",
    "price": "$500",
    "url": "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html"
@@ -659,6 +659,6 @@
    "url": "https://www.chromehearts.com/scarf/math-plus-scarf/222575AEGXXX059.html"
   }
  },
- "updated_at": "2026-12-02T10:34:16Z",
+ "updated_at": "2026-12-03T12:51:47Z",
  "version": 1
 }
