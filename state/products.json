@@ -10,6 +10,7 @@
   "/scents": 1787608457.396503,
   "/shirt": 1787608457.3965034,
   "/shop": 1787608457.396504,
+  "/silichrome": 1797301346.94654,
   "/slippers": 1794003023.4796078,
   "/socks": 1787608457.3965042,
   "/sports-mesh": 1794064050.5839677,
@@ -57,6 +58,10 @@
    "etag": null,
    "last_modified": null
   },
+  "https://www.chromehearts.com/silichrome": {
+   "etag": null,
+   "last_modified": null
+  },
   "https://www.chromehearts.com/slippers": {
    "etag": null,
    "last_modified": null
@@ -83,7 +88,7 @@
   "consecutive_failures": "0",
   "emptied_sections": "[]",
   "failure_alerted": "0",
-  "last_heartbeat": "1797229303.508261",
+  "last_heartbeat": "1797301370.93173",
   "last_new_product_at": "1794993012.0389888",
   "seeded": "1"
  },
@@ -659,6 +664,6 @@
    "url": "https://www.chromehearts.com/scarf/math-plus-scarf/222575AEGXXX059.html"
   }
  },
- "updated_at": "2026-12-14T06:21:44Z",
+ "updated_at": "2026-12-15T02:22:51Z",
  "version": 1
 }
