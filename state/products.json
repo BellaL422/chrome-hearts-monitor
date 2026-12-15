@@ -88,7 +88,7 @@
   "consecutive_failures": "0",
   "emptied_sections": "[]",
   "failure_alerted": "0",
-  "last_heartbeat": "1797301370.93173",
+  "last_heartbeat": "1797371848.7406743",
   "last_new_product_at": "1794993012.0389888",
   "seeded": "1"
  },
@@ -217,8 +217,8 @@
    "category": "/scents",
    "first_seen": 1787608474.4826624,
    "image": "https://www.chromehearts.com/dw/image/v2/bfbv_prd/on/demandware.static/-/Sites-ch-master-catalog/default/dw2d88c1ce/img_products/hi-res/162006CRYXXX272_1.png?sw=800&sh=1000",
-   "in_stock": 0,
-   "last_seen": 1796852976.4561408,
+   "in_stock": 1,
+   "last_seen": 1797371848.738835,
    "name": "+33+ Eau de Parfum",
    "price": "$500",
    "url": "https://www.chromehearts.com/scents/33-eau-de-parfum/162006CRYXXX272.html"
@@ -664,6 +664,6 @@
    "url": "https://www.chromehearts.com/scarf/math-plus-scarf/222575AEGXXX059.html"
   }
  },
- "updated_at": "2026-12-15T02:22:51Z",
+ "updated_at": "2026-12-15T21:57:29Z",
  "version": 1
 }
