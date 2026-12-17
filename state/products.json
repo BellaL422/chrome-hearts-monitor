@@ -88,7 +88,7 @@
   "consecutive_failures": "0",
   "emptied_sections": "[]",
   "failure_alerted": "0",
-  "last_heartbeat": "1797491602.9808297",
+  "last_heartbeat": "1797517602.265116",
   "last_new_product_at": "1794993012.0389888",
   "seeded": "1"
  },
@@ -664,6 +664,6 @@
    "url": "https://www.chromehearts.com/scarf/math-plus-scarf/222575AEGXXX059.html"
   }
  },
- "updated_at": "2026-12-17T07:13:23Z",
+ "updated_at": "2026-12-17T14:26:42Z",
  "version": 1
 }
